@@ -2,6 +2,8 @@
 
 **B.Tech CSE (AI) student (Expected 2027) Â· Full-Stack Developer Â· Seeking a Software Development Engineer role**
 
+**Portfolio:** [rohit-s-portfolio-nu.vercel.app](https://rohit-s-portfolio-nu.vercel.app/)
+
 Supaul, Bihar, India
 
 ---
@@ -50,6 +52,7 @@ Solved **220+ LeetCode problems in C++** â€” [leetcode.com/u/Rohitntpc](htt
 
 ## Connect
 
+- **Portfolio:** [rohit-s-portfolio-nu.vercel.app](https://rohit-s-portfolio-nu.vercel.app/)
 - **Email:** [rohitrajntpc@gmail.com](mailto:rohitrajntpc@gmail.com)
 - **LinkedIn:** [linkedin.com/in/rohit-raj-227690293](https://www.linkedin.com/in/rohit-raj-227690293/)
 - **GitHub:** [github.com/rohitrajntpc-hub](https://github.com/rohitrajntpc-hub)
