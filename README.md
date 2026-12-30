@@ -52,7 +52,7 @@ Solved **220+ LeetCode problems in C++** â€” [leetcode.com/u/Rohitntpc](htt
 
 ## Connect
 
-- **Portfolio:** [rohit-s-portfolio-nu.vercel.app](https://rohit-s-portfolio-nu.vercel.app/)
+- **Portfolio:** [rohit-s-portfolio-nu.vercel.app](https://portfolio-rohitrajsingh.vercel.app/)
 - **Email:** [rohitrajntpc@gmail.com](mailto:rohitrajntpc@gmail.com)
 - **LinkedIn:** [linkedin.com/in/rohit-raj-227690293](https://www.linkedin.com/in/rohit-raj-227690293/)
 - **GitHub:** [github.com/rohitrajntpc-hub](https://github.com/rohitrajntpc-hub)
