@@ -2,7 +2,7 @@
 
 **B.Tech CSE (AI) student (Expected 2027) Â· Full-Stack Developer Â· Seeking a Software Development Engineer role**
 
-**Portfolio:** [rohit-s-portfolio-nu.vercel.app](https://rohit-s-portfolio-nu.vercel.app/)
+**Portfolio:** [rohit-s-portfolio-nu.vercel.app](https://portfolio-rohitrajsingh.vercel.app/)
 
 Supaul, Bihar, India
 
